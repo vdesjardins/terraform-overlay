@@ -24065,6 +24065,88 @@
       "sha256": "f7a80319b1d7d1dcab926f906627824706b9897fed1fd612cc5435f543e673af"
     }
   },
+  "1.17.2": {
+    "x86_64-darwin": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_darwin_amd64.zip",
+      "version": "1.17.2",
+      "sha256": "66b472dcc36cf770d83757ed4d002c476174842c05c68637b40a7e99519cf3e1"
+    },
+    "aarch64-darwin": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_darwin_arm64.zip",
+      "version": "1.17.2",
+      "sha256": "da0c7ef278a911347862758e7573a5907365e66485c2637cf5c217c5e227992e"
+    },
+    "386-freebsd": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_freebsd_386.zip",
+      "version": "1.17.2",
+      "sha256": "c352aa20f979e5109c4fc30095a38de0b2f1c0979cc2c2bf1983e54772ab4a9d"
+    },
+    "x86_64-freebsd": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_freebsd_amd64.zip",
+      "version": "1.17.2",
+      "sha256": "1409b14612621c7dc4cb70f0e9e01604572e6dabff5a08c1fba9023b1e17309c"
+    },
+    "arm-freebsd": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_freebsd_arm.zip",
+      "version": "1.17.2",
+      "sha256": "e4a95732b11a7dea34bbc91c5975ea5a2f15bca9f60786f6cc2b51fc0ddea64c"
+    },
+    "386-linux": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_linux_386.zip",
+      "version": "1.17.2",
+      "sha256": "382939c9d2ded54649e1e062501fcaa1c2076a70bf4632d4838748a039b6c5e9"
+    },
+    "x86_64-linux": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_linux_amd64.zip",
+      "version": "1.17.2",
+      "sha256": "e6f16b2f0b137ee5729caa8c4e79a3bae4ee261acd198a1fcfa8584a6296605b"
+    },
+    "arm-linux": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_linux_arm.zip",
+      "version": "1.17.2",
+      "sha256": "cd4dfed6a2c310f736e33b9e2f3ddcd86c81b392e5d31b51cb55462e6f19e452"
+    },
+    "aarch64-linux": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_linux_arm64.zip",
+      "version": "1.17.2",
+      "sha256": "858e08c181a76b6b223e8c767a8e983922eebe2d062db949a2de66ce040c368c"
+    },
+    "s390x-linux": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_linux_s390x.zip",
+      "version": "1.17.2",
+      "sha256": "435bdac1694936aaeed4a23394fecb3f0ebfc6a03184cb51bdb787f81be7e308"
+    },
+    "386-openbsd": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_openbsd_386.zip",
+      "version": "1.17.2",
+      "sha256": "3d164c90e957c1b1cd649d41adb9e3ef83658d6e421e38c739fb10d5dfd40bff"
+    },
+    "x86_64-openbsd": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_openbsd_amd64.zip",
+      "version": "1.17.2",
+      "sha256": "080e7473e2ce2b9272da85fbf1263438ac68ef377935bd871735d3baf3ebda50"
+    },
+    "x86_64-solaris": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_solaris_amd64.zip",
+      "version": "1.17.2",
+      "sha256": "e9f33dd3917495b424f00ab2debed1b28911276136e4b2c1d5561470a8157ca1"
+    },
+    "386-windows": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_windows_386.zip",
+      "version": "1.17.2",
+      "sha256": "a3a89f2f735affb40e9015b95ce787d12019f1900c84389e2343c52a2823890f"
+    },
+    "x86_64-windows": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_windows_amd64.zip",
+      "version": "1.17.2",
+      "sha256": "2244b7a379ea8c4b224a2eab411b7288f41ef36316fca27ae4b51b1cf2a53024"
+    },
+    "aarch64-windows": {
+      "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_windows_arm64.zip",
+      "version": "1.17.2",
+      "sha256": "4b614fe5aacfe76f6b167c9caad19358a505a601ade0ed25c664fb8ab6f1df19"
+    }
+  },
   "1.2.0": {
     "x86_64-darwin": {
       "url": "https://releases.hashicorp.com/terraform/1.2.0/terraform_1.2.0_darwin_amd64.zip",
